@@ -63,7 +63,4 @@ for i in range(1000):
     n.steps = 0
     tk.update()
 
-
 tk.mainloop()
-
-
